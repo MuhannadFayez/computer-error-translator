@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مترجم أخطاء الكمبيوتر</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            🛠️ مترجم الأخطاء
+        </div>
+
+        <div class="status">
+            ● النظام يعمل
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="badge">
+                💻 مساعد الدعم الفني
+            </div>
+
+            <h1>
+                افهم مشكلة جهازك
+                <span>بسهولة</span>
+            </h1>
+
+            <p>
+                اكتب رمز الخطأ أو صف المشكلة بكلمات بسيطة،
+                وسنخبرك بالمعنى وطريقة الحل.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="errorInput"
+                    placeholder="مثال: النت خربان أو 0X80070005"
+                    autocomplete="off"
+                >
+
+                <button onclick="findError()">
+                    بحث
+                </button>
+
+            </div>
+
+            <button class="clear-btn" onclick="clearSearch()">
+                مسح البحث
+            </button>
+
+        </section>
+
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <strong>100+</strong>
+                <span>مشكلة</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>7</strong>
+                <span>تصنيفات</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>24/7</strong>
+                <span>متاح دائمًا</span>
+            </div>
+
+        </section>
+
+
+        <section <section class="how-it-works">
+
+    <div class="section-title">
+        <h2>كيف يعمل الموقع؟</h2>
+        <p>حل مشكلة جهازك في 3 خطوات بسيطة</p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+            <span>01</span>
+            <h3>اكتب المشكلة</h3>
+            <p>اكتب رمز الخطأ أو صف المشكلة التي تواجهها.</p>
+        </div>
+
+        <div class="step">
+            <span>02</span>
+            <h3>ابحث عن الحل</h3>
+            <p>سيبحث الموقع داخل قاعدة بيانات المشاكل.</p>
+        </div>
+
+        <div class="step">
+            <span>03</span>
+            <h3>طبّق الحل</h3>
+            <p>اقرأ معنى المشكلة واتبع خطوات الحل.</p>
+        </div>
+
+    </div>
+
+</section>class="categories-section">
+
+            <div class="section-title">
+                <h2>تصفح المشاكل</h2>
+                <p>اختر القسم الذي تواجه مشكلة فيه</p>
+            </div>
+
+            <div class="categories">
+
+                <button onclick="showCategory('all')">
+                    <span>📋</span>
+                    <strong>كل المشاكل</strong>
+                    <small>عرض الكل</small>
+                </button>
+
+                <button onclick="showCategory('windows')">
+                    <span>🪟</span>
+                    <strong>Windows</strong>
+                    <small>مشاكل النظام</small>
+                </button>
+
+                <button onclick="showCategory('internet')">
+                    <span>🌐</span>
+                    <strong>الإنترنت</strong>
+                    <small>مشاكل الاتصال</small>
+                </button>
+
+                <button onclick="showCategory('wifi')">
+                    <span>📶</span>
+                    <strong>Wi-Fi</strong>
+                    <small>مشاكل الشبكة</small>
+                </button>
+
+                <button onclick="showCategory('printer')">
+                    <span>🖨️</span>
+                    <strong>الطابعات</strong>
+                    <small>مشاكل الطباعة</small>
+                </button>
+
+                <button onclick="showCategory('sound')">
+                    <span>🔊</span>
+                    <strong>الصوت</strong>
+                    <small>مشاكل الصوت</small>
+                </button>
+
+                <button onclick="showCategory('storage')">
+                    <span>💾</span>
+                    <strong>التخزين</strong>
+                    <small>الهارد والـ SSD</small>
+                </button>
+
+                <button onclick="showCategory('hardware')">
+                    <span>⚙️</span>
+                    <strong>الهاردوير</strong>
+                    <small>قطع الجهاز</small>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section id="result" class="result-section"></section>
+
+    </main>
+
+
+    <footer>
+    <p>مترجم أخطاء الكمبيوتر</p>
+    <span>تم تطويره بواسطة <strong>مهند المخلفي</strong></span>
+</footer>
+
+
+    <script src="errors.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
